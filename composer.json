@@ -1,0 +1,19 @@
+{
+  "name": "piotrpress/upload-mimes",
+  "type": "wordpress-plugin",
+  "license": "GPL-3.0-or-later",
+  "description": "This plugin allows you to define MIME types for file uploads in WordPress via the UPLOAD_MIMES constant.",
+  "homepage": "https://github.com/PiotrPress/wordpress-upload-mimes",
+  "authors": [
+    {
+      "name": "Piotr Niewiadomski",
+      "homepage": "https://piotr.press"
+    }
+  ],
+  "keywords": [
+    "wordpress", "wp", "plugin", "upload", "mime", "types", "file", "uploads"
+  ],
+  "require": {
+    "php": ">=7.4"
+  }
+}
